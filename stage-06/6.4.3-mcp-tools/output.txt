@@ -1,0 +1,49 @@
+# Real run output (python, no API key needed)
+# Command: python stage-06/6.4.3-mcp-tools/run_tools.py
+
+
+check_room | readOnlyHint=True | Check how many rooms are left and the price for a date.
+{
+  "date": {
+    "description": "Date as YYYY-MM-DD, for example 2026-12-24",
+    "title": "Date",
+    "type": "string"
+  },
+  "room_type": {
+    "description": "Room category",
+    "enum": [
+      "standard",
+      "deluxe",
+      "family"
+    ],
+    "title": "Room Type",
+    "type": "string"
+  }
+}
+
+book_room | readOnlyHint=None | Book one room. Fails if no room is left.
+{
+  "date": {
+    "description": "Date as YYYY-MM-DD",
+    "title": "Date",
+    "type": "string"
+  },
+  "room_type": {
+    "description": "Room category",
+    "enum": [
+      "standard",
+      "deluxe",
+      "family"
+    ],
+    "title": "Room Type",
+    "type": "string"
+  }
+}
+
+--- calls ---
+book_room standard: isError=False -> {
+  "booked": "standard",
+  "date": "2026-12-24",
+  "rooms_left": 2
+}
+book_room deluxe: isError=True -> Error executing tool book_room

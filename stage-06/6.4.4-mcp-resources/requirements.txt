@@ -1,0 +1,4 @@
+google-genai
+mcp
+pydantic
+python-dotenv

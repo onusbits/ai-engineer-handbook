@@ -1,0 +1,12 @@
+# Real run output (python, no API key needed)
+# Command: python stage-03/3.2.3-quantization/quant_demo.py
+
+scale : 0.0074
+int8  : [68, -42, 3, 127, -118, 15]
+  +0.500 -> +0.503  (error 0.0033)
+  -0.310 -> -0.311  (error 0.0009)
+  +0.020 -> +0.022  (error 0.0022)
+  +0.940 -> +0.940  (error 0.0000)
+  -0.870 -> -0.873  (error 0.0034)
+  +0.110 -> +0.111  (error 0.0010)
+7B model: fp16 14 GB | int8 7 GB | int4 3.5 GB

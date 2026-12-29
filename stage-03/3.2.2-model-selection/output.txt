@@ -1,0 +1,3 @@
+STATUS: not-run
+REASON: package 'google-genai' not installed in the build sandbox (no network); install from requirements.txt and run
+COMMAND: GEMINI_MODELS="model-a,model-b" python stage-03/3.2.2-model-selection/pick_model.py

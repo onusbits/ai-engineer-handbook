@@ -1,0 +1,11 @@
+# Real run output (python, no API key needed)
+# Command: python stage-01/1.1.1-fundamentals/cart_bill.py
+
+First item : Keyboard, other items: 3
+Quantities : {'Keyboard': 1, 'Mouse': 2, 'Cable': 3, 'Webcam': 1}
+Costly     : ['Keyboard', 'Webcam']
+Subtotal   : 4550
+GST (18%)  : 819.0
+Total      : 5369.0
+['a']
+['a', 'b']

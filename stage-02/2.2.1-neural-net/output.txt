@@ -1,0 +1,10 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.2.1-neural-net/neuron_net.py
+
+is_new coupon -> offer discount?
+   [0 0]  -> 0.00  (expected 0)
+   [0 1]  -> 1.00  (expected 1)
+   [1 0]  -> 1.00  (expected 1)
+   [1 1]  -> 0.00  (expected 0)
+Total parameters (weights + biases): 9
+Predictions match target: True

@@ -1,0 +1,6 @@
+# Real run output (python, no API key needed)
+# Command: python stage-03/3.2.5-lora/lora_math.py
+
+full layer : 16,777,216 params
+LoRA r=8   : 65,536 params (0.39% of full)
+W + A@B = [[1.1, 0.0, 0.2], [0.0, 1.0, 0.0], [0.2, 0.0, 1.4]]

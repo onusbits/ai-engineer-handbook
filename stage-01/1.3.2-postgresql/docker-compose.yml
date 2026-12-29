@@ -1,0 +1,11 @@
+# Start PostgreSQL:   docker compose -f stage01_programming/14_postgresql/docker-compose.yml up -d
+# Stop and remove:    docker compose -f stage01_programming/14_postgresql/docker-compose.yml down
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: lab
+      POSTGRES_PASSWORD: lab123   # only for local practice
+      POSTGRES_DB: shop
+    ports:
+      - "5432:5432"

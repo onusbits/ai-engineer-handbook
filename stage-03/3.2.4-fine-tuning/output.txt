@@ -1,0 +1,6 @@
+# Real run output (python, no API key needed)
+# Command: python stage-03/3.2.4-fine-tuning/make_dataset.py
+
+train 6
+val 2
+test 2

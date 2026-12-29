@@ -1,0 +1,5 @@
+# Real run output (python, no API key needed)
+# Command: python stage-04/4.1.5-async/async_demo.py
+
+['A done', 'B done', 'C done']
+2 seconds

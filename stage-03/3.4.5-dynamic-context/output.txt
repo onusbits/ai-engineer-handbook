@@ -1,0 +1,15 @@
+# Real run output (python, no API key needed)
+# Command: python stage-03/3.4.5-dynamic-context/dynamic_ctx.py
+
+Today: 2026-12-29
+Guest: Asha
+Policy: Gold members get free late checkout.
+Note: late checkout needs front-desk approval.
+Question: Can I get late checkout? 
+
+Today: 2026-12-29
+Guest: Ravi
+Policy: Standard checkout is 11 AM.
+Note: late checkout needs front-desk approval.
+Question: Can I get late checkout? 
+

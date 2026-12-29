@@ -1,0 +1,11 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.3.4-nlp-basics/review_sentiment.py
+
+Before: The room was clean and the staff were very friendly
+After : the room was clean and the staff were very friendly
+Test accuracy: 0.89
+'the staff was rude and the room was dirty'      -> positive probability 0.21
+'lovely clean room and friendly team'            -> positive probability 0.86
+'not good at all'                                -> positive probability 0.52
+Most negative words: ['rude', 'dirty', 'slow', 'terrible']
+Most positive words: ['excellent', 'friendly', 'great', 'clean']

@@ -1,0 +1,3 @@
+STATUS: not-run
+REASON: needs network access, an API key or a running server (not available in the build sandbox)
+COMMAND: python stage-02/2.1.5-serving/call_api.py

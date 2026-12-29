@@ -1,0 +1,24 @@
+# Real run output (python, no API key needed)
+# Command: python stage-06/6.4.6-mcp-auth/run_auth.py
+
+
+=== no token ===
+hotel_info: isError=True -> Error executing tool hotel_info
+list_bookings: isError=True -> Error executing tool list_bookings
+
+=== guest ===
+hotel_info: isError=False -> {
+  "name": "Sunrise Hotel",
+  "checkout": "11:00"
+}
+list_bookings: isError=True -> Error executing tool list_bookings
+
+=== staff ===
+hotel_info: isError=False -> {
+  "name": "Sunrise Hotel",
+  "checkout": "11:00"
+}
+list_bookings: isError=False -> {
+  "G-101": "deluxe, 2026-12-25",
+  "G-102": "family, 2026-12-24"
+}

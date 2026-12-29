@@ -1,0 +1,6 @@
+# Real run output (python, no API key needed)
+# Command: python stage-01/1.2.6-api-design/design_rules.py
+
+GET /v1/products?page=3&size=10 -> {'data': ['product-21', 'product-22', 'product-23', 'product-24', 'product-25'], 'page': 3, 'size': 10, 'total': 25, 'has_next': False}
+GET /v1/products/5   -> {'status': 200, 'data': 'product-5'}
+GET /v1/products/99  -> {'status': 404, 'error': {'code': 'PRODUCT_NOT_FOUND', 'message': 'No product with id 99'}}

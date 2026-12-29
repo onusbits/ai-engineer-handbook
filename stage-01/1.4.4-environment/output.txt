@@ -1,0 +1,4 @@
+# Real run output (python, no API key needed)
+# Command: python stage-01/1.4.4-environment/settings.py
+
+Settings(app_env='development', db_url='sqlite:///local.db', debug=False, api_key_set=False)

@@ -1,0 +1,3 @@
+STATUS: not-run
+REASON: package 'google-genai' not installed in the build sandbox (no network); install from requirements.txt and run (needs a Gemini API key)
+COMMAND: python stage-06/6.1.2-tools-database/call_db_tools.py

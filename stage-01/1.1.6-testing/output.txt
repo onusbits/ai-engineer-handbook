@@ -1,0 +1,17 @@
+# Real run output (python, no API key needed)
+# Command: python -m pytest stage-01/1.1.6-testing -v
+
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- python
+cachedir: .pytest_cache
+rootdir: <repo>
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 5 items
+
+stage-01/1.1.6-testing/test_cart.py::test_add_gst_default_rate PASSED    [ 20%]
+stage-01/1.1.6-testing/test_cart.py::test_add_gst_many_values[0-0.0] PASSED [ 40%]
+stage-01/1.1.6-testing/test_cart.py::test_add_gst_many_values[50-59.0] PASSED [ 60%]
+stage-01/1.1.6-testing/test_cart.py::test_add_gst_many_values[200-236.0] PASSED [ 80%]
+stage-01/1.1.6-testing/test_cart.py::test_negative_amount_fails PASSED   [100%]
+
+============================== 5 passed in 0.03s ===============================

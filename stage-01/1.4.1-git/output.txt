@@ -1,0 +1,11 @@
+# Real run output (python, no API key needed)
+# Command: bash stage-01/1.4.1-git/git_flow.sh
+
+--- history (newest first)
+Greet the user
+Add app.py
+--- branches
+feature/greeting
+main
+--- status
+(empty above = nothing left to commit)

@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "text": "[page 1]\n\n# Candidate\n\nBackend Engineer | Data Pipelines | Cloud\n\n---\n\n## SUMMARY\n\nBackend engineer with 4 years of experience building data pipelines and REST services in Python. Built an order-tracking platform for a retail chain and a log search tool for a logistics team. Comfortable with PostgreSQL, Redis and Docker.\n\n## SKILLS\n\nPython, FastAPI, PostgreSQL, Redis, Docker, Git, Linux, pytest, AWS S3, Airflow, SQL tuning, REST API design.\n\n## EXPERIENCE\n\n### Northwind Retail Tech (Sample Company)\n**Backend Engineer** | Jan 2023 - Present"
+  },
+  {
+    "id": 2,
+    "text": "### Northwind Retail Tech (Sample Company)\n**Backend Engineer** | Jan 2023 - Present\n\n- Built the order-tracking service in FastAPI and PostgreSQL; response time fell from 900 ms to 220 ms.\n- Added a Redis cache for product lookups, which cut database load by about 40 percent.\n- Wrote nightly Airflow jobs that load sales data into the reporting database.\n\n### Contoso Logistics (Sample Company)\n**Junior Developer** | Jun 2021 - Dec 2022\n\n- Built a log search tool for the dispatch team using Python and SQLite.\n- Wrote pytest tests for the route-planning module and raised coverage from 35 to 80 percent.\n\n## PROJECTS"
+  },
+  {
+    "id": 3,
+    "text": "## PROJECTS\n\n### ParcelTrack - Delivery Tracking API\nFastAPI service that gives customers live delivery status. Uses PostgreSQL for orders and Redis for hot lookups. Deployed with Docker on a small cloud VM.\n\n### LogLens - Log Search Tool\nCommand-line tool that indexes server logs and answers questions like \"which service failed most last week\". Written in Python with SQLite full-text search.\n\n## EDUCATION\n\nB.E. Computer Science, Sample Institute of Technology, 2021.\n\n## CERTIFICATIONS\n\nCloud Practitioner (sample certificate), Docker Foundations (sample certificate)."
+  }
+]

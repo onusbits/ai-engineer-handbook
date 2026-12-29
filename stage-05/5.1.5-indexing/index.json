@@ -1,0 +1,461 @@
+{
+  "#": [
+    "resume-1"
+  ],
+  "##": [
+    "resume-1",
+    "resume-2",
+    "resume-3"
+  ],
+  "###": [
+    "resume-1",
+    "resume-2",
+    "resume-3"
+  ],
+  "1": [
+    "resume-1"
+  ],
+  "2023": [
+    "resume-1",
+    "resume-2"
+  ],
+  "4": [
+    "resume-1"
+  ],
+  "airflow": [
+    "resume-1",
+    "resume-2"
+  ],
+  "api": [
+    "resume-1",
+    "resume-3"
+  ],
+  "aws": [
+    "resume-1"
+  ],
+  "backend": [
+    "resume-1",
+    "resume-2"
+  ],
+  "building": [
+    "resume-1"
+  ],
+  "built": [
+    "resume-1",
+    "resume-2"
+  ],
+  "candidate": [
+    "resume-1"
+  ],
+  "chain": [
+    "resume-1"
+  ],
+  "cloud": [
+    "resume-1",
+    "resume-3"
+  ],
+  "comfortable": [
+    "resume-1"
+  ],
+  "company": [
+    "resume-1",
+    "resume-2"
+  ],
+  "data": [
+    "resume-1",
+    "resume-2"
+  ],
+  "design": [
+    "resume-1"
+  ],
+  "docker": [
+    "resume-1",
+    "resume-3"
+  ],
+  "engineer": [
+    "resume-1",
+    "resume-2"
+  ],
+  "experience": [
+    "resume-1"
+  ],
+  "fastapi": [
+    "resume-1",
+    "resume-2",
+    "resume-3"
+  ],
+  "git": [
+    "resume-1"
+  ],
+  "jan": [
+    "resume-1",
+    "resume-2"
+  ],
+  "linux": [
+    "resume-1"
+  ],
+  "log": [
+    "resume-1",
+    "resume-2",
+    "resume-3"
+  ],
+  "logistics": [
+    "resume-1",
+    "resume-2"
+  ],
+  "northwind": [
+    "resume-1",
+    "resume-2"
+  ],
+  "order": [
+    "resume-1",
+    "resume-2"
+  ],
+  "page": [
+    "resume-1"
+  ],
+  "pipelines": [
+    "resume-1"
+  ],
+  "platform": [
+    "resume-1"
+  ],
+  "postgresql": [
+    "resume-1",
+    "resume-2",
+    "resume-3"
+  ],
+  "present": [
+    "resume-1",
+    "resume-2"
+  ],
+  "pytest": [
+    "resume-1",
+    "resume-2"
+  ],
+  "python": [
+    "resume-1",
+    "resume-2",
+    "resume-3"
+  ],
+  "redis": [
+    "resume-1",
+    "resume-2",
+    "resume-3"
+  ],
+  "rest": [
+    "resume-1"
+  ],
+  "retail": [
+    "resume-1",
+    "resume-2"
+  ],
+  "s3": [
+    "resume-1"
+  ],
+  "sample": [
+    "resume-1",
+    "resume-2",
+    "resume-3"
+  ],
+  "search": [
+    "resume-1",
+    "resume-2",
+    "resume-3"
+  ],
+  "services": [
+    "resume-1"
+  ],
+  "skills": [
+    "resume-1"
+  ],
+  "sql": [
+    "resume-1"
+  ],
+  "summary": [
+    "resume-1"
+  ],
+  "team": [
+    "resume-1",
+    "resume-2"
+  ],
+  "tech": [
+    "resume-1",
+    "resume-2"
+  ],
+  "tool": [
+    "resume-1",
+    "resume-2",
+    "resume-3"
+  ],
+  "tracking": [
+    "resume-1",
+    "resume-2",
+    "resume-3"
+  ],
+  "tuning": [
+    "resume-1"
+  ],
+  "years": [
+    "resume-1"
+  ],
+  "2021": [
+    "resume-2",
+    "resume-3"
+  ],
+  "2022": [
+    "resume-2"
+  ],
+  "220": [
+    "resume-2"
+  ],
+  "35": [
+    "resume-2"
+  ],
+  "40": [
+    "resume-2"
+  ],
+  "80": [
+    "resume-2"
+  ],
+  "900": [
+    "resume-2"
+  ],
+  "about": [
+    "resume-2"
+  ],
+  "added": [
+    "resume-2"
+  ],
+  "by": [
+    "resume-2"
+  ],
+  "cache": [
+    "resume-2"
+  ],
+  "contoso": [
+    "resume-2"
+  ],
+  "coverage": [
+    "resume-2"
+  ],
+  "cut": [
+    "resume-2"
+  ],
+  "database": [
+    "resume-2"
+  ],
+  "dec": [
+    "resume-2"
+  ],
+  "developer": [
+    "resume-2"
+  ],
+  "dispatch": [
+    "resume-2"
+  ],
+  "fell": [
+    "resume-2"
+  ],
+  "from": [
+    "resume-2"
+  ],
+  "into": [
+    "resume-2"
+  ],
+  "jobs": [
+    "resume-2"
+  ],
+  "jun": [
+    "resume-2"
+  ],
+  "junior": [
+    "resume-2"
+  ],
+  "load": [
+    "resume-2"
+  ],
+  "lookups": [
+    "resume-2",
+    "resume-3"
+  ],
+  "module": [
+    "resume-2"
+  ],
+  "ms": [
+    "resume-2"
+  ],
+  "nightly": [
+    "resume-2"
+  ],
+  "percent": [
+    "resume-2"
+  ],
+  "planning": [
+    "resume-2"
+  ],
+  "product": [
+    "resume-2"
+  ],
+  "projects": [
+    "resume-2",
+    "resume-3"
+  ],
+  "raised": [
+    "resume-2"
+  ],
+  "reporting": [
+    "resume-2"
+  ],
+  "response": [
+    "resume-2"
+  ],
+  "route": [
+    "resume-2"
+  ],
+  "sales": [
+    "resume-2"
+  ],
+  "service": [
+    "resume-2",
+    "resume-3"
+  ],
+  "sqlite": [
+    "resume-2",
+    "resume-3"
+  ],
+  "tests": [
+    "resume-2"
+  ],
+  "that": [
+    "resume-2",
+    "resume-3"
+  ],
+  "time": [
+    "resume-2"
+  ],
+  "using": [
+    "resume-2"
+  ],
+  "which": [
+    "resume-2",
+    "resume-3"
+  ],
+  "wrote": [
+    "resume-2"
+  ],
+  "answers": [
+    "resume-3"
+  ],
+  "b.e": [
+    "resume-3"
+  ],
+  "certificate": [
+    "resume-3"
+  ],
+  "certifications": [
+    "resume-3"
+  ],
+  "command": [
+    "resume-3"
+  ],
+  "computer": [
+    "resume-3"
+  ],
+  "customers": [
+    "resume-3"
+  ],
+  "delivery": [
+    "resume-3"
+  ],
+  "deployed": [
+    "resume-3"
+  ],
+  "education": [
+    "resume-3"
+  ],
+  "failed": [
+    "resume-3"
+  ],
+  "foundations": [
+    "resume-3"
+  ],
+  "full": [
+    "resume-3"
+  ],
+  "gives": [
+    "resume-3"
+  ],
+  "hot": [
+    "resume-3"
+  ],
+  "indexes": [
+    "resume-3"
+  ],
+  "institute": [
+    "resume-3"
+  ],
+  "last": [
+    "resume-3"
+  ],
+  "like": [
+    "resume-3"
+  ],
+  "line": [
+    "resume-3"
+  ],
+  "live": [
+    "resume-3"
+  ],
+  "loglens": [
+    "resume-3"
+  ],
+  "logs": [
+    "resume-3"
+  ],
+  "most": [
+    "resume-3"
+  ],
+  "orders": [
+    "resume-3"
+  ],
+  "parceltrack": [
+    "resume-3"
+  ],
+  "practitioner": [
+    "resume-3"
+  ],
+  "questions": [
+    "resume-3"
+  ],
+  "science": [
+    "resume-3"
+  ],
+  "server": [
+    "resume-3"
+  ],
+  "small": [
+    "resume-3"
+  ],
+  "status": [
+    "resume-3"
+  ],
+  "technology": [
+    "resume-3"
+  ],
+  "text": [
+    "resume-3"
+  ],
+  "uses": [
+    "resume-3"
+  ],
+  "vm": [
+    "resume-3"
+  ],
+  "week": [
+    "resume-3"
+  ],
+  "written": [
+    "resume-3"
+  ]
+}

@@ -1,0 +1,6 @@
+{"input": "Any rooms free on Monday?", "output": "booking"}
+{"input": "Need a table for 4 tonight", "output": "booking"}
+{"input": "Card was charged twice", "output": "payment"}
+{"input": "Payment link expired", "output": "payment"}
+{"input": "Reserve a suite next week", "output": "booking"}
+{"input": "Invoice is wrong", "output": "payment"}

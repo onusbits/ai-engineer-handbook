@@ -1,0 +1,6 @@
+# Real run output (python, no API key needed)
+# Command: python stage-01/1.1.4-type-hints/typed_orders.py
+
+['Ravi', 'Meena']
+1 900.0
+2 500.0

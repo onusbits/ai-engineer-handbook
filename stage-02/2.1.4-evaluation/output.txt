@@ -1,0 +1,19 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.1.4-evaluation/model_eval.py
+
+Cancel rate in data: 10%
+Dummy accuracy     : 0.90  <- the accuracy trap
+Confusion matrix [[TN FP] [FN TP]]:
+ [[383  68]
+ [  6  43]]
+              precision    recall  f1-score   support
+
+      stayed       0.98      0.85      0.91       451
+   cancelled       0.39      0.88      0.54        49
+
+    accuracy                           0.85       500
+   macro avg       0.69      0.86      0.72       500
+weighted avg       0.93      0.85      0.88       500
+
+ROC AUC            : 0.95
+5-fold F1          : 0.58 (+/- 0.02)

@@ -1,0 +1,6 @@
+.env
+chroma_data/
+app.log
+data/resume.txt
+.venv/
+__pycache__/

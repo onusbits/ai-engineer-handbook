@@ -1,0 +1,24 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.4.4-encoder-decoder/enc_dec_masks.py
+
+Encoder (full view):
+              room      for      two   nights
+    room      0.97     0.00     0.01     0.02
+     for      0.00     0.99     0.00     0.01
+     two      0.23     0.21     0.40     0.15
+  nights      0.15     0.36     0.07     0.42
+
+Decoder (causal mask, cannot see the future):
+           <start>     book      now
+ <start>      1.00     0.00     0.00
+    book      0.48     0.52     0.00
+     now      0.00     0.01     0.99
+
+Cross-attention (decoder looks at the input):
+              room      for      two   nights
+ <start>      0.35     0.17     0.18     0.30
+    book      0.11     0.58     0.13     0.17
+     now      0.01     0.37     0.59     0.03
+
+Future leak in decoder? False
+Model families -> encoder-only: BERT | decoder-only: GPT, Gemini, Claude | encoder-decoder: T5

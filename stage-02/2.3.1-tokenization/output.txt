@@ -1,0 +1,14 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.3.1-tokenization/bpe_tokens.py
+
+First 6 merges: ['oo', 'ki', 'kin', 'boo', 'ch', 'che']
+booking    -> ['booking']
+bookings   -> ['bookings']
+checkout   -> ['checkout']
+roommates  -> ['roommate', 's']
+rebooking  -> ['r', 'e', 'booking']
+
+Words : 7
+Chars : 39
+BPE   : 23 (our tiny BPE)
+Example price: 1,000,000 tokens x Rs 20 per 1M tokens = Rs 20

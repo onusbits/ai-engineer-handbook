@@ -1,0 +1,7 @@
+# Real run output (python, no API key needed)
+# Command: python stage-01/1.1.2-oop/notify_wallet.py
+
+Email to Ravi: Order shipped
+SMS to Ravi: Order shipped
+Balance: 300
+Error: Not enough balance

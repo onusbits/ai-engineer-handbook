@@ -1,0 +1,10 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.4.3-positional/pos_encoding.py
+
+No positions  -> 'guest' vector same in both orders? True (model cannot see order)
+With positions-> 'guest' vector same in both orders? False (order now matters)
+
+Position vectors (first 4 numbers):
+  position 0: [0. 1. 0. 1.]
+  position 1: [0.84 0.54 0.1  1.  ]
+  position 2: [ 0.91 -0.42  0.2   0.98]

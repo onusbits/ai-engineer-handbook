@@ -1,0 +1,8 @@
+# Real run output (python, no API key needed)
+# Command: python stage-03/3.1.2-open-models/open_vs_api.py
+
+   10M tokens/month | API $    5.00 | GPU $600.00 | API
+  100M tokens/month | API $   50.00 | GPU $600.00 | API
+ 1000M tokens/month | API $  500.00 | GPU $600.00 | API
+ 5000M tokens/month | API $ 2500.00 | GPU $600.00 | self-host
+Break-even: 1200M tokens/month (ignores ops effort and quality gap)

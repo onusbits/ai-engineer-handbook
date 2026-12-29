@@ -1,0 +1,9 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.1.1-supervised/cancel_predict.py
+
+LogisticRegression       accuracy = 0.86
+DecisionTreeClassifier   accuracy = 0.86
+New booking cancel? (tree) -> 1
+Regression: price per night ~ 1505, per star ~ 1168
+Average error (MAE) = Rs 231
+3 nights, 4 stars -> 9286

@@ -1,0 +1,13 @@
+# Real run output (python, no API key needed)
+# Command: python stage-06/6.4.2-mcp-server/test_server.py
+
+Tools: ['check_room', 'weather']
+check_room -> {
+  "date": "2026-12-24",
+  "room_type": "standard",
+  "rooms_left": 3,
+  "price_inr": 3500
+}
+no data date -> {
+  "error": "no data for 2026-01-01"
+}

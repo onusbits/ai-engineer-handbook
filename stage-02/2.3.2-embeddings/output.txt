@@ -1,0 +1,11 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.3.2-embeddings/word_vectors.py
+
+Vector for 'room' (first 8 numbers): [0. 0. 0. 0. 1. 0. 1. 0.]
+Closest to 'room'     : [('suite', 0.91), ('staff', 0.76), ('receptionist', 0.73)]
+Closest to 'bed'      : [('sofa', 0.94), ('clean', 0.86), ('friendly', 0.86)]
+Closest to 'clean'    : [('dirty', 0.94), ('bed', 0.86), ('friendly', 0.86)]
+
+'clean room with soft bed'     -> best match: 'the room was clean and the bed was soft' (0.59)
+'rude staff'                   -> best match: 'the staff was friendly and the manager was helpful' (0.19)
+'tasty breakfast buffet'       -> best match: 'breakfast was tasty and the buffet was fresh' (0.69)

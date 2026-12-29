@@ -1,0 +1,14 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.3.3-attention/attention_basic.py
+
+word    weight
+the     0.03 #
+room    0.42 ################
+was     0.02 
+clean   0.05 #
+but     0.02 
+staff   0.39 ###############
+were    0.02 
+rude    0.05 #
+sum of weights: 1.0
+context vector: [0.83 0.14 0.09]

@@ -1,0 +1,8 @@
+# Real run output (python, no API key needed)
+# Command: python stage-01/1.2.4-authentication/login_token.py
+
+Right password: True
+Wrong password: False
+Token parts   : 3
+User from token: 7
+Tampered token : None

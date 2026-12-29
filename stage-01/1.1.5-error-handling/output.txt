@@ -1,0 +1,11 @@
+# Real run output (python, no API key needed)
+# Command: python stage-01/1.1.5-error-handling/safe_config.py
+
+  (finished reading config)
+Port: 8000
+  (finished reading config)
+Config problem: Config is not valid JSON
+  (finished reading config)
+Config problem: Config has no 'port'
+  (finished reading config)
+Config problem: 'port' must be a number

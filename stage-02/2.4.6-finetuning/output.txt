@@ -1,0 +1,11 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.4.6-finetuning/domain_tune.py
+
+Pretrained model on hotel test text  : perplexity 39.61
+Fine-tuned model on hotel test text  : perplexity 2.57 (lower = better)
+General test BEFORE tuning           : perplexity 2.89
+General test AFTER tuning            : perplexity 3.84
+General test after OVER-tuning       : perplexity 27.76
+
+One 4096x4096 layer: full fine-tune = 16,777,216 params, LoRA (rank 8) = 65,536 params
+LoRA trains only 0.39% of that layer

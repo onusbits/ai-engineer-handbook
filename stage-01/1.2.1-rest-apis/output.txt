@@ -1,0 +1,7 @@
+# Real run output (python, no API key needed)
+# Command: python stage-01/1.2.1-rest-apis/todo_rest.py
+
+GET /todos -> 200 [{'id': 1, 'title': 'Learn REST'}]
+POST /todos -> 201 {'id': 2, 'title': 'Learn FastAPI'}
+GET /todos/2 -> 200 {'id': 2, 'title': 'Learn FastAPI'}
+GET /todos/99 -> 404 {'error': 'not found'}

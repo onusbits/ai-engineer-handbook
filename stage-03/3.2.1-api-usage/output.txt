@@ -1,0 +1,3 @@
+STATUS: not-run
+REASON: package 'google-genai' not installed in the build sandbox (no network); install from requirements.txt and run
+COMMAND: python stage-03/3.2.1-api-usage/call_api.py

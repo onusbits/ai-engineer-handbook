@@ -1,0 +1,4 @@
+# Real run output (python, no API key needed)
+# Command: python stage-01/1.4.3-docker/app.py
+
+Hello world from Python 3.13 inside the container

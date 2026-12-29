@@ -1,0 +1,5 @@
+# Real run output (python, no API key needed)
+# Command: python stage-03/3.1.0-llm-intro/next_word.py
+
+book a room for friday .
+after 'a' -> {'room': 2, 'table': 1}

@@ -1,0 +1,14 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.4.7-inference/decode_sampling.py
+
+temperature 0.2        booking=0.92 room=0.08 cancel=0.01 pizza=0.00 refund=0.00 stay=0.00
+temperature 1.0        booking=0.45 room=0.27 cancel=0.17 pizza=0.01 refund=0.06 stay=0.04
+temperature 2.0        booking=0.31 room=0.25 cancel=0.19 pizza=0.04 refund=0.12 stay=0.09
+top-k (k=3)            booking=0.51 room=0.31 cancel=0.19 pizza=0.00 refund=0.00 stay=0.00
+top-p (p=0.9)          booking=0.47 room=0.29 cancel=0.17 pizza=0.00 refund=0.06 stay=0.00
+
+Greedy pick : booking
+Sampled x8  : ['refund', 'room', 'refund', 'booking', 'room', 'booking', 'cancel', 'booking']
+
+Work units, 500-token prompt + 200 new tokens: no cache = 36,453,400, KV cache = 120,100 (304x less)
+KV cache for one 8000-token chat on a 7B-size model (float16): about 3.9 GB

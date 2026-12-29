@@ -1,0 +1,3 @@
+STATUS: not-run
+REASON: needs a file produced by an earlier lesson that could not be run here (API-made file)
+COMMAND: python stage-05/5.2.5-similarity-search/similar_chunks.py

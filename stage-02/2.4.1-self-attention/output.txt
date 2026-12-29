@@ -1,0 +1,13 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.4.1-self-attention/self_attention.py
+
+Attention weights (row = word looking, column = word looked at):
+           guest  booked       a    room
+   guest    0.38    0.13    0.46    0.03
+  booked    0.01    0.00    0.13    0.86
+       a    0.91    0.00    0.08    0.00
+    room    0.01    0.25    0.08    0.66
+Each row sums to: [1. 1. 1. 1.]
+Output shape: (4, 4) (same number of words, new context-aware vectors)
+Max weight with scaling   : 0.91
+Max weight without scaling: 0.99

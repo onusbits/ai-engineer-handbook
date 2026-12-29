@@ -1,0 +1,6 @@
+# Real run output (python, no API key needed)
+# Command: python stage-05/5.1.4-metadata/add_metadata.py
+
+resume-1 [1] Candidate
+resume-2 [1] Northwind Retail Tech (Sample Company)
+resume-3 [1] PROJECTS

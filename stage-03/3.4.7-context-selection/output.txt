@@ -1,0 +1,9 @@
+# Real run output (python, no API key needed)
+# Command: python stage-03/3.4.7-context-selection/select_ctx.py
+
+What time is checkout?
+  - Checkout time is 11 AM for all guests.
+  - Late checkout is free for Gold members.
+Is late checkout free?
+  - Late checkout is free for Gold members.
+  - Checkout time is 11 AM for all guests.

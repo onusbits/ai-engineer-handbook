@@ -1,0 +1,7 @@
+# Real run output (python, no API key needed)
+# Command: python stage-01/1.1.3-async/fetch_many.py
+
+['A done', 'B done', 'C done']
+One by one   : 1.5 sec
+['A done', 'B done', 'C done']
+All together : 0.5 sec

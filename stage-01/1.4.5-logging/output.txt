@@ -1,0 +1,13 @@
+# Real run output (python, no API key needed)
+# Command: python stage-01/1.4.5-logging/log_demo.py
+
+INFO | orders | payment started amount=500
+INFO | orders | payment done
+INFO | orders | payment started amount=0
+ERROR | orders | payment failed
+Traceback (most recent call last):
+  File "<repo>/stage-01/1.4.5-logging/log_demo.py", line 20, in pay
+    raise ValueError("amount must be positive")
+ValueError: amount must be positive
+WARNING | orders | stock is low
+{"level": "INFO", "logger": "json_demo", "msg": "order created"}

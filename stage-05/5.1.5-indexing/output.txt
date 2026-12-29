@@ -1,0 +1,6 @@
+# Real run output (python, no API key needed)
+# Command: python stage-05/5.1.5-indexing/build_index.py
+
+Query: React experience
+resume-1 score 1 | Candidate
+   [page 1]  # Candidate  Backend Engineer | Data Pipelines | Cloud  ---  ## SUMMARY  Backend engineer 

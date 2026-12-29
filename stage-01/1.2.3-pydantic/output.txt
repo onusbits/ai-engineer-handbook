@@ -1,0 +1,8 @@
+# Real run output (python, no API key needed)
+# Command: python stage-01/1.2.3-pydantic/user_model.py
+
+name='Ravi' age=25 email='ravi@example.com' city='Chennai'
+{'name': 'Ravi', 'age': 25, 'email': 'ravi@example.com', 'city': 'Chennai'}
+name -> String should have at least 2 characters
+age -> Input should be greater than or equal to 18
+email -> String should match pattern '^[^@\s]+@[^@\s]+\.[a-z]+$'

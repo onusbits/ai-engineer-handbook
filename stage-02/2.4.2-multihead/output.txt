@@ -1,0 +1,19 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.4.2-multihead/multi_head.py
+
+Shapes -> Q: (2, 4, 4)  weights: (2, 4, 4)  output: (4, 8)
+
+Head 0 attention (row looks at column):
+    guest   0.00   0.00   0.00   1.00
+   booked   0.40   0.03   0.03   0.53
+        a   0.02   0.94   0.04   0.00
+     room   0.00   1.00   0.00   0.00
+
+Head 1 attention (row looks at column):
+    guest   0.00   0.00   0.00   1.00
+   booked   0.00   0.01   0.11   0.87
+        a   0.72   0.16   0.08   0.04
+     room   0.02   0.98   0.00   0.00
+
+Average difference between head 0 and head 1: 0.15
+Attention parameters: 256

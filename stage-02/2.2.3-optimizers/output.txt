@@ -1,0 +1,7 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.2.3-optimizers/optim_compare.py
+
+SGD       after 100 steps: x=  1.4686 y=  0.0001 loss=1.07838
+Momentum  after 100 steps: x=  0.0523 y=  0.0103 loss=0.00668
+Adam      after 100 steps: x= -0.0421 y=  0.0060 loss=0.00271
+SGD with lr=0.025 (too big): loss=3.3e+37  <- diverged

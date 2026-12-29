@@ -1,0 +1,3 @@
+STATUS: not-run
+REASON: needs a running server, input or long runtime (timed out in build sandbox)
+COMMAND: python -m uvicorn app:app --reload --app-dir stage-01/1.2.2-fastapi

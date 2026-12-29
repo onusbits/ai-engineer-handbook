@@ -1,0 +1,6 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.1.3-features/prepare_features.py
+
+Columns after prep : ['num__lead_days', 'num__price', 'num__prev_cancels', 'num__price_per_lead_day', 'cat__room_type_double', 'cat__room_type_single', 'cat__room_type_suite']
+Test accuracy      : 0.78
+Missing in test    : 10 (pipeline handles them)

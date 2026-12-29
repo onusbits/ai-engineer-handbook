@@ -1,0 +1,9 @@
+# Real run output (python, no API key needed)
+# Command: python stage-02/2.4.5-pretraining/next_token.py
+
+After 'guest': [('booked', 0.25), ('.', 0.13), ('ate', 0.13)]
+After 'room'  : [('.', 0.33), ('has', 0.33), ('ate', 0.02)]
+Perplexity 'the guest booked a room'  : 2.91
+Perplexity 'room a booked guest the'  : 69.37 (scrambled = more surprise)
+Generated: the staff served room . a room booked a
+Vocabulary size: 23 | training words: 71

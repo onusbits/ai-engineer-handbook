@@ -1,0 +1,5 @@
+# Real run output (python, no API key needed)
+# Command: python stage-01/1.4.6-cloud-fundamentals/storage_demo.py
+
+LocalStorage -> file://photos/user7.jpg | same data back: True
+FakeBucket   -> https://my-bucket.s3.amazonaws.com/photos/user7.jpg | same data back: True

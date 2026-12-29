@@ -1,0 +1,20 @@
+# Real run output (python, no API key needed)
+# Command: bash stage-01/1.4.2-linux/linux_basics.sh
+
+folder: (temp folder)
+app.log
+--- cat + grep: only error lines
+ERROR db down
+ERROR db down
+--- pipe: count error lines
+2
+--- sort + uniq: which message repeats?
+      2 db down
+--- permissions
+-rw-r--r--
+-rwxr-xr-x
+hi
+--- find: all .log files
+./logs/app.log
+--- environment variable
+APP_ENV is production
